@@ -1,28 +1,131 @@
 # bulk_import.txt file with just URLs on separate lines.
 # You CAN comment with "#" and "//" if you desire!
 
+// Star Wars (Movies and TV)
+https://theposterdb.com/set/82588
+
 # --- Movies ---------------------------------------------
+// DIIIVOY MCU
+https://theposterdb.com/set/71510
 
-// The Dark Knight Collection
-https://theposterdb.com/set/13035
+// RedHeadedJedi Alien Set
+https://theposterdb.com/set/357
 
-// Pirates of the Caribbean:
-https://mediux.pro/sets/12816
+// Alien: Romulus
+https://theposterdb.com/set/286656
 
-// The Terminator
-https://mediux.pro/sets/10551
+// Monsterverse
+https://theposterdb.com/set/287615
 
+// Jurrasic Park
+https://theposterdb.com/set/97241
+
+// Dreamworks Animation
+https://theposterdb.com/set/65006
+
+// John Wick
+https://theposterdb.com/set/9826
+
+// The Kingsman
+https://theposterdb.com/set/55
+
+// Planet of the Apes
+https://theposterdb.com/set/86302
+
+// Mission Impossible
+https://theposterdb.com/set/1001
+https://theposterdb.com/set/232336
+
+// Spiderverse
+https://theposterdb.com/set/209374
+
+// Taylor Swift
+https://theposterdb.com/set/244889
+
+// The Meg
+https://theposterdb.com/set/224686
+
+// The Mummy
 
 # --- TV Shows -----------------------------------------
-
-// Futurama
-https://mediux.pro/sets/21200
-https://mediux.pro/sets/1993
 
 // Bob's Burgers
 https://mediux.pro/sets/208
 https://mediux.pro/sets/27633
 
-// Archer
-https://mediux.pro/sets/10988
-https://mediux.pro/sets/4394
+// Bluey
+https://mediux.pro/sets/33169
+
+// Arcane
+https://mediux.pro/sets/28725
+
+// Brooklyn Nine-Nine
+https://mediux.pro/sets/20720
+
+// Community
+https://mediux.pro/sets/28726
+https://mediux.pro/sets/32796
+
+// The Good Place
+https://mediux.pro/sets/14943
+https://mediux.pro/sets/33188
+
+// Happy Ending
+https://mediux.pro/sets/30189
+https://mediux.pro/sets/31367
+
+// New Girl
+https://mediux.pro/sets/31514
+https://mediux.pro/sets/2637
+
+// The Paper
+https://mediux.pro/sets/36641
+
+// Parks and Recreation
+https://mediux.pro/sets/34448
+
+// Scrubs
+https://mediux.pro/sets/8008
+https://mediux.pro/sets/28112
+
+// Stranger Things
+https://mediux.pro/sets/12020
+
+// DMV
+https://mediux.pro/sets/38957
+
+// One Piece
+https://mediux.pro/sets/8850
+
+// Shrinking
+https://mediux.pro/sets/28878
+
+// Watchmen
+https://mediux.pro/sets/11637
+
+// The Witcher
+https://mediux.pro/sets/33345
+
+// Ted
+https://mediux.pro/sets/1987
+
+// Psych
+https://mediux.pro/sets/26733
+
+// Cyberpunk: Edgerunner
+https://mediux.pro/sets/8776
+
+// Pluribus
+https://mediux.pro/sets/36052
+
+// Blue Eye Samurai
+https://mediux.pro/sets/2395
+https://mediux.pro/sets/33266
+
+// I Think yiou should leave
+https://mediux.pro/sets/31658
+https://mediux.pro/sets/31025
+
+// Vinland Saga
+https://mediux.pro/sets/6526
+https://mediux.pro/sets/31383
