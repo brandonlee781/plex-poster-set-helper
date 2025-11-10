@@ -962,8 +962,8 @@ def parse_cli_urls(file_path, tv, movies):
 
 def cleanup():
     '''Function to handle cleanup tasks on exit.'''
-    if plex:
-        print("Closing Plex server connection...")
+    # if plex:
+    #     print("Closing Plex server connection...")
     print("Exiting application. Cleanup complete.")
     
 atexit.register(cleanup)
